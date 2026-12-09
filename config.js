@@ -1,4 +1,4 @@
 window.SF_CONFIG = {
-  url: "SUA_PROJECT_URL",
-  key: "SUA_CHAVE_PUBLICA"
+  url: "https://nifkxjgyfwmcgojhjrlu.supabase.co/rest/v1/",
+  key: "sb_publishable_H6CRC9D8Uxi6PZvkVbEDdA_MZ6tNdtW"
 };
